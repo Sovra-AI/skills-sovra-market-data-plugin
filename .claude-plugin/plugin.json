@@ -1,0 +1,4 @@
+{
+  "name": "skills-sovra-market-data-plugin",
+  "description": "Check daily currency reference rates and their history automatically, without keys or account setup. Rates are not live trading quotes."
+}
